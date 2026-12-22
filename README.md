@@ -129,4 +129,4 @@ Automated tests for the same checks: `php artisan test --filter=ProjectManagemen
 
 ## Video demonstration
 
-Link: _add your video link here_
+Link: [Watch the video demonstration](https://drive.google.com/file/d/1QbSYxCWjf1oI-YQRdlWizeTo0EQlq4lY/view?usp=drive_link)
